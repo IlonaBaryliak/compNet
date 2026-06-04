@@ -1,0 +1,4 @@
+﻿  client.cpp
+C:\ПМ\комп'ютерні мережі\Project3.1new\client.cpp(53,42): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\ПМ\комп'ютерні мережі\Project3.1new\client.cpp(91,69): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  Project3.1new.vcxproj -> C:\ПМ\комп'ютерні мережі\Project3new\x64\Debug\Project3.1new.exe

@@ -1,0 +1,3 @@
+﻿  server.cpp
+C:\ПМ\комп'ютерні мережі\Project3new\server.cpp(67,47): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  Project3new.vcxproj -> C:\ПМ\комп'ютерні мережі\Project3new\x64\Debug\Project3new.exe
